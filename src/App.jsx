@@ -17,7 +17,7 @@ export default function App() {
   return (
     <AuthProvider>
       <ReportProvider>
-        <HashRouter>
+        <BrowserRouter>
           <div className="app-shell">
             <Navbar />
             <main className="main-content">
@@ -57,7 +57,7 @@ export default function App() {
               <p>TraceIt · The Lost & Found Network · A little kindness goes a long way. © 2026 TraceIt</p>
             </footer>
           </div>
-        </HashRouter>
+        </BrowserRouter>
       </ReportProvider>
     </AuthProvider>
   );
